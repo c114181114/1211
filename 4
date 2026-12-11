@@ -1,0 +1,13 @@
+/* 預設寬螢幕（如 1024px）為三欄版面 */
+.container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+/* 視窗寬度小於或等於 600px（如 375px）時改為一欄 */
+@media (max-width: 600px) {
+  .container {
+    grid-template-columns: 1fr;
+  }
+}
