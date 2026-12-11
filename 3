@@ -1,0 +1,10 @@
+.card {
+  /* 設定平滑轉場，寫在原本的 .card 才能讓移入與移開都有效果 */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  /* 滑鼠移入時向上位移 6px 並微微放大 */
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
